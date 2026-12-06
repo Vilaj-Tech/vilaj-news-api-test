@@ -2,6 +2,84 @@
   {
     "source": {
       "id": null,
+      "name": "Stateline.org"
+    },
+    "author": "Robbie Sequeira",
+    "title": "Parents in 8 States Are Suing Google Over AI in Schools",
+    "description": "“Google has exploited its trusted position in K-12 education to serve its bottom line,” the lawsuit argues.",
+    "url": "https://stateline.org/2026/12/03/parents-across-8-states-sue-google-over-ai-in-schools/",
+    "urlToImage": "https://truthout.org/app/uploads/2026/12/GettyImages-2304668888.jpg",
+    "publishedAt": "2026-12-05T16:40:52Z",
+    "content": "Did you know that Truthout is a nonprofit and independently funded by readers like you? If you value what we do, please support our work with a donation.\r\nParents across eight states have filed a cla… [+4178 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Truthout"
+    },
+    "author": "Emily Drabinski",
+    "title": "Profit-Seeking E-Book Companies Are Squeezing Public Libraries With Rising Rates",
+    "description": "OverDrive, owned by the private equity firm KKR, now controls more than 90 percent of the library e-book market.",
+    "url": "https://truthout.org/articles/profit-seeking-e-book-companies-are-squeezing-public-libraries-with-rising-rates/",
+    "urlToImage": "https://truthout.org/app/uploads/2026/12/GettyImages-1242656736-2400x1350.jpg",
+    "publishedAt": "2026-12-05T16:34:39Z",
+    "content": "Part of the Series\r\nDid you know that Truthout is a nonprofit and independently funded by readers like you? If you value what we do, please support our work with a donation.\r\nIt has never been easier… [+5487 chars]"
+  },
+  {
+    "source": {
+      "id": "usa-today",
+      "name": "USA Today"
+    },
+    "author": "Stephen Borelli",
+    "title": "How does the youth path to the USWNT differ from the men’s?",
+    "description": "In a world of high-cost teams and a fragmented youth space, do we ensure all girls get the opportunity to go as far as they can? We asked US Soccer.",
+    "url": "https://www.usatoday.com/story/sports/soccer/2026/12/05/what-is-girls-youth-path-uswnt-us-soccer-explanation/93040083007/",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/6690c07abee0152031eef1f947807d73da5f1e8489cd3a032f104ca484f0c8f1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F2f819679b1a56e80fac945e1d4b2abd5.jpg",
+    "publishedAt": "2026-12-05T13:00:53Z",
+    "content": "USA TODAY Sports spoke with the U.S. Soccer Federation about the state of the American youth game and the pipeline to the top following last summer's World Cup. Since its round of 16 finish, the USMN… [+13466 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "The Root"
+    },
+    "author": "Angela Wilson",
+    "title": "A Lot Happened This Week: Here is the Biggest News Black Folks Need to Know",
+    "description": "From Rep. Troy Carter leading a record-breaking 68 Black lawmakers to Honda abruptly pulling the plug on its HBCU Battle of the Bands, this week gave us plenty to talk about.Read more...",
+    "url": "https://www.theroot.com/a-lot-happened-this-week-here-is-the-biggest-news-blac-2000138466",
+    "urlToImage": null,
+    "publishedAt": "2026-12-05T07:20:13Z",
+    "content": "WASHINGTON, DC – APRIL 29: Congressman Troy Carter (D-LA) speaks at a press conference with other members of the Congressional Black Caucus on the Supreme Court decision in Louisiana v. Callais, at t… [+9768 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Streetsblog.org"
+    },
+    "author": "John Greenfield",
+    "title": "Families for Safe Streets honors Chicago crash survivor Rudy Faust for his efforts to pass Illinois’ Stop Super Speeder bill",
+    "description": null,
+    "url": "https://chi.streetsblog.org/2026/12/04/families-for-safe-streets-honors-chicago-crash-survivor-rudy-faust-for-his-efforts-to-pass-illinois-stop-super-speeder-bill",
+    "urlToImage": "https://chi.streetsblog.org/wp-content/uploads/sites/15/2026/12/8643220891_bcf80ab577_k.jpg",
+    "publishedAt": "2026-12-05T02:54:14Z",
+    "content": "This post is sponsored by Ride Illinois.\r\nYesterday, the national traffic safety advocacy group Families for Safe Streets announced that it’s honoring Chicago crash survivor Rudy Faust with an Outsta… [+5192 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Nature.com"
+    },
+    "author": "Xu Chen Yuxin Wu Tingting Xie Yuchuan Guo Yanquan Lv Anant Madabhushi Xiujuan Lei Zaiyi Liu Peng Gao Cheng Lu",
+    "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+    "description": "The current artificial intelligence (AI) assisted breast cancer (BCa) diagnosis lack adequate validation for practical clinical implementation. In here, the authors show that BCa Computer-aided Diagnosis (BCaCAD) System could improve diagnostic performance an…",
+    "url": "https://www.nature.com/articles/s41467-026-79748-3.pdf",
+    "urlToImage": null,
+    "publishedAt": "2026-12-05T00:00:00Z",
+    "content": "<li>Department of Pathology, Qilu Hospital, Shandong University, Jinan, China\r\nXu Chen &amp; Peng Gao\r\n</li><li>Department of Computer Science, Emory University, Atlanta, GA, USA\r\nYuxin Wu\r\n</li><li>… [+1453 chars]"
+  },
+  {
+    "source": {
+      "id": null,
       "name": "The New Yorker"
     },
     "author": "David Remnick",
@@ -50,83 +128,5 @@
     "urlToImage": "https://variety.com/wp-content/uploads/2026/11/Unauthorised-Absence-StillA1.jpeg",
     "publishedAt": "2026-12-04T17:00:00Z",
     "content": "A failure to recognize and support neurodivergent children’s needs underpins the upsetting experience for many families eager to educate their children within a system that appears stubborn to change… [+11397 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Harvard Magazine"
-    },
-    "author": "David L. Tannenwald",
-    "title": "The (Basketball) Ties that Bind Harvard and Duke",
-    "description": "The (Basketball) Ties that Bind Harvard and Duke\n14896409763e87…\nFri, 12/04/2026 - 10:00\n\n\n At his Cape Cod home, Tommy Amaker, the Stemberg coach of Harvard men’s basketball, displays a photo from his playing days at Duke University. It shows him clutching t…",
-    "url": "https://www.harvardmagazine.com/basketball/tommy-amaker-crimson-coach-duke",
-    "urlToImage": "https://www.harvardmagazine.com/sites/default/files/styles/16_9_1920x1080/public/2026-12/hm_12.3.26_tommy-amaker.webp?h=d126c638&itok=Kw4N05Es",
-    "publishedAt": "2026-12-04T15:00:13Z",
-    "content": "At his Cape Cod home, Tommy Amaker, the Stemberg coach of Harvard mens basketball, displays a photo from his playing days at Duke University. It shows him clutching the ball near the floor, away from… [+6879 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Wonkette.com"
-    },
-    "author": "Evan Hurst",
-    "title": "Trump Handling This NVIDIA Scandal Just Fine, You Bet, He’s President Mr. Cool!",
-    "description": "Mister Very Legal Very Cool!",
-    "url": "https://www.wonkette.com/p/trump-handling-this-nvidia-scandal",
-    "urlToImage": "https://substackcdn.com/image/fetch/$s_!uZuw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefda1d2b-dc15-41f5-8b6e-6391e87260e1_1820x1146.png",
-    "publishedAt": "2026-12-04T13:55:35Z",
-    "content": "Donald Trump is not panicked about life or his presidency or all the ways suddenly it looks like the walls are closing in around him, because hes a traitor who finally managed to sell out the United … [+6620 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Www.gov.uk"
-    },
-    "author": "Foreign, Commonwealth & Development Office",
-    "title": "Return of Ukrainian children: joint statement to the OSCE Ministerial Council 2026",
-    "description": "The Group of Friends of Ukrainian Children calls for the immediate, safe and unconditional return of all Ukrainian children forcibly transferred or deported.",
-    "url": "https://www.gov.uk/government/speeches/return-of-ukrainian-children-joint-statement-to-the-osce-ministerial-council-2026",
-    "urlToImage": "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-schema-placeholder-1x1-2672c0fb7a5d5f947d880522c509ebe7f2be090885883cc94418f6860e812e15.png",
-    "publishedAt": "2026-12-04T11:36:59Z",
-    "content": "I have the honour to deliver a shorter version of this statement on behalf of the following members of the Informal Group of Friends of Ukrainian Children: Albania, Australia, Andorra, Bosnia and Her… [+5485 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "The Intercept"
-    },
-    "author": "The Intercept Briefing",
-    "title": "Socialist Down: Spanish Elections and the Global Far Right",
-    "description": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell.\nThe post Socialist Down: Spanish Elections and the Global Far Right appeared first on The Intercept.",
-    "url": "https://theintercept.com/2026/12/04/spain-election-eu-right-immigration/",
-    "urlToImage": "https://theintercept.com/wp-content/uploads/2026/12/Vox-Web.jpg?fit=2000%2C1000",
-    "publishedAt": "2026-12-04T11:00:00Z",
-    "content": "The far right is making political strides around the globe. Even after major upsets for nativist reactionaries from Hungary to Brazil, followed by the blue tsunami in U.S. midterms that dealt a histo… [+48654 chars]"
-  },
-  {
-    "source": {
-      "id": "the-times-of-india",
-      "name": "The Times of India"
-    },
-    "author": "TOI Lifestyle Desk",
-    "title": "Quote of the day by Maya Angelou, \"I learned a long time ago the wisest thing I can do is be on my own side, be an...\"",
-    "description": "Maya Angelou stands as a pivotal emblem of American literature and civil rights. Her powerful autobiographies delve deep into the themes of racism, trauma, and the human spirit's resilience. In her acclaimed work, I Know Why the Caged Bird Sings, she shines a…",
-    "url": "https://timesofindia.indiatimes.com/life-style/books/features/quote-of-the-day-by-maya-angelou-i-learned-a-long-time-ago-the-wisest-thing-i-can-do-is-be-on-my-own-side-be-an-/articleshow/136448606.cms",
-    "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136448719/136448719.jpg",
-    "publishedAt": "2026-12-04T10:28:54Z",
-    "content": "Maya Angelou is one of the most well known poetic voices of America. She was also a civil rights activist and a storyteller who took personal suffering and turned it into powerful literature, gave ex… [+11219 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Human Rights Watch"
-    },
-    "author": "Aisling Reidy",
-    "title": "Georgia: Financial Measures Misused to Silence Civil Society",
-    "description": "Click to expand Image\n \n\n\n\n \n \n \n\n \n \n \n \n The European Court of Human Rights in Strasbourg, France, July 27, 2021.\n © 2021 Dominique Vomer/Sputnik via AP Photo \n \n \n\n\n \n(Berlin, December 4, 2026) – Georgian authorities are misusing financial control measures…",
-    "url": "https://www.hrw.org/news/2026/12/04/georgia-financial-measures-misused-to-silence-civil-society",
-    "urlToImage": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612eca_france_european_court.jpg?h=ac778ff2&itok=LAXzVTiC",
-    "publishedAt": "2026-12-04T10:26:53Z",
-    "content": "(Berlin, December 4, 2026)  Georgian authorities are misusing financial control measures, including freezing bank accounts, to cripple independent civil society organizations, Human Rights Watch said… [+4908 chars]"
   }
 ]

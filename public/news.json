@@ -1,6 +1,123 @@
 [
   {
     "source": {
+      "id": "newsweek",
+      "name": "Newsweek"
+    },
+    "author": "Andrew Stanton",
+    "title": "New poll shows college students want Abdul El-Sayed to run for president",
+    "description": "Senator-elect Abdul El-Sayed of Michigan is the top Democratic choice among college students for the 2028 presidential primary after Representative Alexandria Ocasio-Cortez of New York decided against a presidential run, according to a new poll conducted by A…",
+    "url": "https://www.newsweek.com/abdul-el-sayed-gets-2028-boost-in-new-college-student-poll-12846272",
+    "urlToImage": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2289211665-2.jpg?w=1600&h=900&q=88",
+    "publishedAt": "2026-12-21T16:25:23Z",
+    "content": "Senator-elect Abdul El-Sayed of Michigan is the top Democratic choice among college students for the 2028 presidential primary after Representative Alexandria Ocasio-Cortez of New York decided agains… [+9179 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Devdiscourse"
+    },
+    "author": "Coe-edp",
+    "title": "The Hidden Cost of Free Vaccination and Why Poorer Families Pay a Higher Price | Health",
+    "description": "Read more about The Hidden Cost of Free Vaccination and Why Poorer Families Pay a Higher Price on Devdiscourse",
+    "url": "https://www.devdiscourse.com/article/health/4023947-the-hidden-cost-of-free-vaccination-and-why-poorer-families-pay-a-higher-price",
+    "urlToImage": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/21_12_2026_15_08_33_9535222.png&width=920&format=jpeg",
+    "publishedAt": "2026-12-21T16:19:33Z",
+    "content": "A country can expand childhood vaccination coverage, reduce the number of children missing essential doses and still leave significant inequalities in how families finance immunization. The distincti… [+11261 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Www.gov.uk"
+    },
+    "author": "Marshall Aid Commemoration Commission",
+    "title": "56 American leaders awarded Marshall Scholarships to study in UK",
+    "description": "The UK has awarded 56 Marshall Scholarships to outstanding Americans for fully funded postgraduate study, strengthening UK-US ties in America’s 250th year.",
+    "url": "https://www.gov.uk/government/news/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk",
+    "urlToImage": "https://assets.publishing.service.gov.uk/media/6b293de6e5a4867a05ed2a2c/s960_UK_Gov_Logo.jpg",
+    "publishedAt": "2026-12-21T14:57:10Z",
+    "content": "The UK today announced the newest cohort of 56 Marshall Scholars, welcoming a new generation of exceptional American students who will pursue fully funded graduate study at universities across the UK… [+7436 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Abcnews.com"
+    },
+    "author": "RONALD BLUM",
+    "title": "US soccer coach Martinez wants 'arrogance and personality' of World Cup winner",
+    "description": "Roberto Martinez has been hired to coach the U.S. men's national soccer team",
+    "url": "https://abcnews.com/US/wireStory/new-us-soccer-coach-roberto-martinez-arrogance-personality-139091049",
+    "urlToImage": "https://i.abcnewsfe.com/a/92a4bb6a-3bad-40fd-b8db-e89832216a7a/wirestory_61dd9ec831afe83466b28c03d3216466_16x9.jpg?w=1600",
+    "publishedAt": "2026-12-21T14:25:04Z",
+    "content": "Roberto Martinez is looking beyond the 2030 World Cup to a future when the U.S. men's soccer team will be a world power.\r\nMartinez was hired Monday to coach the U.S., tasked with following Mauricio P… [+4974 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Yahoo Entertainment"
+    },
+    "author": "RONALD BLUM",
+    "title": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner",
+    "description": "Roberto Martinez is looking beyond the 2030 World Cup to a future when the U. men's soccer team will be a world power.",
+    "url": "https://sports.yahoo.com/soccer/articles/us-soccer-coach-roberto-martinez-140300747.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/fc617bcb80d57fb8f15212b64f70a3b5da14479408307c58112f7469bf5b5213/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F69b3a42f3353ab07f439dbc892113111.jpg",
+    "publishedAt": "2026-12-21T14:03:00Z",
+    "content": "Roberto Martinez is looking beyond the 2030 World Cup to a future when the U.S. men's soccer team will be a world power.\r\nMartinez was hired Monday to coach the U.S., tasked with following Mauricio P… [+5003 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Yahoo Entertainment"
+    },
+    "author": "Jeff Rueter",
+    "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+    "description": "Roberto Martínez, pictured at a news conference for Portugal during the 2026 World Cup, has been announced as the new coach of the USA national team.Photograph: Paul Ellis/AFP/Getty Images Roberto Martínez is back in international management, announced Monday…",
+    "url": "https://sports.yahoo.com/soccer/articles/roberto-mart-nez-accepts-usmnt-140154815.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/69b2967fe9b2480d4d7140d3aa1527f196f01e29e9560a575844aead48435d9a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_guardian_765%2F2fe60608d7f0aacd8a7edd738973a91f.jpg",
+    "publishedAt": "2026-12-21T14:01:54Z",
+    "content": "Roberto Martínez is back in international management, announced Monday morning as the new coach of the US men's national team. The Spaniard fills a position that was vacant for merely a month after M… [+6212 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Harvard School of Engineering and Applied Sciences"
+    },
+    "author": "mjorgensen",
+    "title": "HGSE Launches J-Term Fellowship with Public School Districts",
+    "description": "HGSE Launches J-Term Fellowship with Public School Districts\nmjorgensen\nMon, 12/21/2026 - 08:34\n\n field engagement\n J-Term\n Dean's Education Fellows\n public education\nAnne Shackleford\n \n \n \n \n \n \n \n \n \n \n \n \n\n \r\n\n\n\n\n\n \r\n\n \n\n \n \n \n \n \n\n\n\n\n\n \r\n\n \n\n December 21,…",
+    "url": "https://www.gse.harvard.edu/ideas/news/26/12/hgse-launches-j-term-fellowship-public-school-districts",
+    "urlToImage": "https://www.gse.harvard.edu/sites/default/files/styles/social_share_cropped/public/2026-12/def_2027_districts.png?h=7fb717b8&itok=GUYhlsNS",
+    "publishedAt": "2026-12-21T13:34:11Z",
+    "content": "The Harvard Graduate School of Education is deepening ties with public school districts around the country and expanding opportunities for HGSE students to learn in the field through the Deans Educat… [+4560 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Mdpi.com"
+    },
+    "author": "Neena Singla",
+    "title": "Rodents as Hosts and Potential Reservoirs of Parasitic Zoonoses: A Narrative Review of Selected Ectoparasites and Endoparasites of Public Health Significance",
+    "description": "Rodents are ecologically adaptable and widely distributed mammals that serve as hosts and, for selected parasites, maintenance reservoirs with public health and veterinary implications. This narrative review synthesizes selected published evidence on rodent-a…",
+    "url": "https://www.mdpi.com/2673-6772/6/6/70",
+    "urlToImage": "https://mdpi-res.com/img/journals/parasitologia-logo-social.png?47430a462bd250c1",
+    "publishedAt": "2026-12-21T13:13:50Z",
+    "content": "1Department of Zoology, Punjab Agricultural University, Ludhiana 141004, Punjab, India\r\n2Department of Veterinary Parasitology, Guru Angad Dev Veterinary and Animal Sciences University, Ludhiana 1410… [+148215 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Lowimpactfruit.com"
+    },
+    "author": "John Aiken",
+    "title": "I Quit My Job",
+    "description": "I met a woman recently who told me she was considering joining a nunnery.",
+    "url": "https://www.lowimpactfruit.com/p/i-quit-my-job",
+    "urlToImage": "https://substackcdn.com/image/fetch/$s_!5PiG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7bb1b838-94a6-4b3c-b500-6a7ed2302f26_768x1024.jpeg",
+    "publishedAt": "2026-12-21T00:57:43Z",
+    "content": "I met a woman recently who told me she was considering joining a nunnery. She gave me the sense that she was missing something in life. I hope that she finds it. I can understand the desire for a mon… [+20374 chars]"
+  },
+  {
+    "source": {
       "id": null,
       "name": "The Atlantic"
     },
@@ -11,122 +128,5 @@
     "urlToImage": null,
     "publishedAt": "2026-12-20T14:00:00Z",
     "content": "Subscribe here:  Apple Podcasts | Spotify | YouTubeOne of the many things that Donald Trump brought to an end was the grip of a certain kind of old-line conservatism on the Republican Party. When Wil… [+53272 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Maize n Brew"
-    },
-    "author": "Von Lozon",
-    "title": "Jake Dickert explains how he plans to build Michigan Football’s roster",
-    "description": "Jake Dickert specifically explained how he and GM Rob Schlaeger plan to build Michigan Football’s roster through high school recruiting and the transfer portal:",
-    "url": "https://www.maizenbrew.com/football/131779/jake-dickert-michigan-football-roster-building-portal-nil-rob-schlaeger",
-    "urlToImage": "https://s.yimg.com/lo/mysterio/api/6559f9fc313a609599e25fbb5525262a38be2f6ebcf71b901f1331f5813099b1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F828a4835d2fbf6fab214b229dcbaf145.jpg",
-    "publishedAt": "2026-12-20T12:00:00Z",
-    "content": "There's no right or wrong way to build a college football roster. If that were the case, every college football program would be really good, and there would probably be one of those \"for dummies\" bo… [+6218 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "The Daily Caller"
-    },
-    "author": "Spencer Lombardo",
-    "title": "Some School Superintendents Are Paid More Than The President Of The United States, So What Are Taxpayers Getting In Return?",
-    "description": "Several school superintendents across America are raking in annual salaries of hundreds of thousands of dollars. What are taxpayers getting in return?",
-    "url": "https://dailycaller.com/2026/12/19/school-superintendents-benefit-huge-salaries-illinois-policy-institute-lilly-rossi-report/",
-    "urlToImage": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https%3A%2F%2Fcdn01.dailycaller.com%2Fwp-content%2Fuploads%2F2026%2F12%2FGettyImages-1208727810.jpg",
-    "publishedAt": "2026-12-20T02:04:50Z",
-    "content": "Several school superintendents across America are raking in annual salaries of hundreds of thousands of dollars, begging the question: What are taxpayers getting in return?\r\nFifteen superintendents i… [+6389 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Dailymail.com"
-    },
-    "author": "Natasha Anderson",
-    "title": "Vile text about Meghan Markle rocks school as teacher sues, claiming racist colleagues wanted black staff dressed as 'butlers and mammies' for 'old south' event",
-    "description": "Messages presented as evidence in court, reviewed by the Daily Mail, appear to show board members made remarks about several black people, including Meghan Markle.",
-    "url": "https://www.dailymail.com/news/article-16268277/meghan-markle-georgia-school-racism-lawsuit.html",
-    "urlToImage": "https://i.dailymail.com/1s/2026/12/15/16/112952961-0-image-m-8_1797352129971.jpg",
-    "publishedAt": "2026-12-19T16:19:01Z",
-    "content": "Racist Georgia school board members exchanged vile messages including a hateful text about Meghan Markle and wrongfully terminated a hardworking black teacher, a discrimination lawsuit alleges.  \r\nDr… [+11190 chars]"
-  },
-  {
-    "source": {
-      "id": "usa-today",
-      "name": "USA Today"
-    },
-    "author": "Stephen Borelli",
-    "title": "Coach prepares IMG athletes for next level with care, but tough coaching",
-    "description": "Part 3 of our series on high school culture among football champs looks at how IMG Academy coach's rough edge helps players conquer what comes next.",
-    "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/19/greg-studrawa-img-academy-coach-nil-transfer-portal-jayden-wade/93302386007/",
-    "urlToImage": "https://s.yimg.com/lo/mysterio/api/45131af12d642eb2044e3082df6994a6241cffe22e010e6c94fe12b3d3633853/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F252cce320544fc4c6f6c8c11d310a4eb.jpg",
-    "publishedAt": "2026-12-19T12:04:29Z",
-    "content": "USA TODAY Sports interviewed the head coach of three high school football teams that won state titles or in one case, made a case for a national title this fall. We asked them what it takes to win it… [+12760 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Lawyersgunsmoneyblog.com"
-    },
-    "author": "Erik Loomis",
-    "title": "Erik Visits an American Grave, Part 2,298",
-    "description": "This is the grave of Warren Candler. Born in 1857 in Villa Rica, Georgia, Candler grew up the son of a prosperous farmer, which I assume meant slaveowner as well. The family were devout Methodists and for sure Christianity and slavery went together just fine …",
-    "url": "https://www.lawyersgunsmoneyblog.com/2026/12/erik-visits-an-american-grave-part-2298",
-    "urlToImage": "https://www.lawyersgunsmoneyblog.com/wp-content/uploads/2026/12/IMG_8913-scaled.jpeg",
-    "publishedAt": "2026-12-19T12:00:00Z",
-    "content": "This is the grave of Warren Candler. \r\nBorn in 1857 in Villa Rica, Georgia, Candler grew up the son of a prosperous farmer, which I assume meant slaveowner as well. The family were devout Methodists … [+6852 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Frontofficesports.com"
-    },
-    "author": "Kennington III Smith",
-    "title": "Texas AD Chris Del Conte on Full Rides, the NCAA, and Life in the SEC",
-    "description": "No. 5 Texas hosts No. 12 Boise State on Saturday.",
-    "url": "https://frontofficesports.com/article/texas-chris-del-conte-full-rides-ncaa-life-in-sec/",
-    "urlToImage": "https://s.yimg.com/lo/mysterio/api/06c6ea92f64295df96cb8a02f8711ba66d5b5143fa3ffe37d7828ad6a73bb547/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffront_office_sports_190%2F528adda11b2b4f81ac1ebfce64e2f0ae.jpg_up.jpg",
-    "publishedAt": "2026-12-18T14:00:00Z",
-    "content": "No. 5 Texas is set to host No. 12 Boise State on Saturday afternoon in the first round of the College Football Playoff. The matchup will mark the second time in three years the Longhorns have hosted … [+13121 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Ms. Magazine"
-    },
-    "author": "Amanda Litman’s writing for Ms",
-    "title": "Ms. Magazine’s Top Feminists of 2026",
-    "description": "In a year that tested our democracy, our rights and, at times, our capacity for hope, feminists showed up.\nThey organized their communities, challenged unjust laws, held powerful men accountable, made history and shattered glass ceilings. And in November, wom…",
-    "url": "https://msmagazine.com/2026/12/18/ms-magazine-top-feminists-year-2026/",
-    "urlToImage": "https://msmagazine.com/wp-content/uploads/2026/12/Courtesy-of-Georgia-Fort-Jay-Janner-_-The-Austin-American-Statesman-via-Getty-Images-Michael-M.-Santiago-_-Getty-Images.png",
-    "publishedAt": "2026-12-18T12:00:00Z",
-    "content": "From left: Independent journalist Georgia Fort, Texas Gov.-elect Gina Hinojosa and childrens educator and human rights advocate Rachel Griffin Accurso (Ms. Rachel), three of Ms. magazines top feminis… [+26713 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Ms. Magazine"
-    },
-    "author": "Amanda Litman’s writing for Ms",
-    "title": "Ms. Magazine’s 2026 Feminists of the Year",
-    "description": "In a year that tested our democracy, our rights and, at times, our capacity for hope, feminists showed up.\nThey organized their communities, challenged unjust laws, held powerful men accountable, made history and shattered glass ceilings. And in November, wom…",
-    "url": "https://msmagazine.com/2026/12/18/ms-magazine-top-feminists-of-the-year-2026/",
-    "urlToImage": "https://msmagazine.com/wp-content/uploads/2026/12/Courtesy-of-Georgia-Fort-Jay-Janner-_-The-Austin-American-Statesman-via-Getty-Images-Michael-M.-Santiago-_-Getty-Images.png",
-    "publishedAt": "2026-12-18T12:00:00Z",
-    "content": "From left: Independent journalist Georgia Fort, Texas Gov.-elect Gina Hinojosa and childrens educator and human rights advocate Rachel Griffin Accurso (Ms. Rachel), three of Ms. magazines top feminis… [+26713 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Thepinknews.com"
-    },
-    "author": "Joanna Carter Tipton",
-    "title": "Reform-run council votes to restrict children’s access to trans-related library books",
-    "description": "The 44–21 vote backs a policy that would stop books on gender transition being displayed or made available to children without parental consent.\nThe post Reform-run council votes to restrict children’s access to trans-related library books appeared first on P…",
-    "url": "https://www.thepinknews.com/2026/12/18/kent-trans-books-2026/",
-    "urlToImage": "https://www.thepinknews.com/wp-content/uploads/2026/12/reform-council-restricts-children-trans-books.jpg",
-    "publishedAt": "2026-12-18T10:15:22Z",
-    "content": "Kent County Council has voted to restrict childrens access to 53 library books about gender transition, after a Reform UK-backed motion passed by 44 votes to 21.\r\nThe motion introduces a policy in wh… [+3000 chars]"
   }
 ]

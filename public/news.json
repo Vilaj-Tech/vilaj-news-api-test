@@ -2,6 +2,45 @@
   {
     "source": {
       "id": null,
+      "name": "New York Post"
+    },
+    "author": "Zain Khan",
+    "title": "California kids could be banned from using cellphones all day at school under new bill",
+    "description": "Assembly Bill 229 would restrict students' smartphone use from the first bell to the last, but key details, including enforcement, are still undecided.",
+    "url": "https://nypost.com/2026/12/22/us-news/california-bill-could-take-school-cellphone-crackdown-even-further/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42785391.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-22T20:17:16Z",
+    "content": "California kids could soon have to kiss their cellphones goodbye from the first bell to the last.\r\nA new bill in Sacramento would crack down on smartphone use throughout the school day, including lun… [+2867 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "The Atlantic"
+    },
+    "author": "Rose Horowitch",
+    "title": "College Educations, On Sale Now",
+    "description": "Suddenly students and their families have the power.",
+    "url": "https://www.theatlantic.com/ideas/2026/12/college-tuition-scholarships-sale/689860/?utm_source=feed",
+    "urlToImage": null,
+    "publishedAt": "2026-12-22T20:00:00Z",
+    "content": "It’s a good time to be a wealthy, average student applying to college in America. Colleges and universities have the capacity to educate at least 21 million students. But in the past decade, the numb… [+8408 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "IndieWire"
+    },
+    "author": "Alison Foreman",
+    "title": "Georgia Built Its Film Industry on Tax Credits. Can Those Same Incentives Keep AI From Taking It Apart?",
+    "description": "State Sen. Donzella James tells IndieWire about Georgia's legislative efforts to protect film and TV jobs from AI — and her own unsettling encounter with a digital version of herself on TikTok.",
+    "url": "https://www.indiewire.com/features/interviews/georgia-film-tax-credit-protect-workers-from-ai-1235238526/",
+    "urlToImage": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-2181279184.jpg",
+    "publishedAt": "2026-12-22T18:45:00Z",
+    "content": "Sen. Donzella James is allergic to cats. Of course, you wouldn’t know that following the AI-generated version of her on TikTok.\r\nThe Georgiastate senator, who spoke with IndieWire on Monday, said a w… [+9750 chars]"
+  },
+  {
+    "source": {
+      "id": null,
       "name": "Yahoo Entertainment"
     },
     "author": "Sami Haider",
@@ -89,44 +128,5 @@
     "urlToImage": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2289211665-2.jpg?w=1600&h=900&q=88",
     "publishedAt": "2026-12-21T16:25:23Z",
     "content": "Senator-elect Abdul El-Sayed of Michigan is the top Democratic choice among college students for the 2028 presidential primary after Representative Alexandria Ocasio-Cortez of New York decided agains… [+9179 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Devdiscourse"
-    },
-    "author": "Coe-edp",
-    "title": "The Hidden Cost of Free Vaccination and Why Poorer Families Pay a Higher Price | Health",
-    "description": "Read more about The Hidden Cost of Free Vaccination and Why Poorer Families Pay a Higher Price on Devdiscourse",
-    "url": "https://www.devdiscourse.com/article/health/4023947-the-hidden-cost-of-free-vaccination-and-why-poorer-families-pay-a-higher-price",
-    "urlToImage": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/21_12_2026_15_08_33_9535222.png&width=920&format=jpeg",
-    "publishedAt": "2026-12-21T16:19:33Z",
-    "content": "A country can expand childhood vaccination coverage, reduce the number of children missing essential doses and still leave significant inequalities in how families finance immunization. The distincti… [+11261 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Www.gov.uk"
-    },
-    "author": "Marshall Aid Commemoration Commission",
-    "title": "56 American leaders awarded Marshall Scholarships to study in UK",
-    "description": "The UK has awarded 56 Marshall Scholarships to outstanding Americans for fully funded postgraduate study, strengthening UK-US ties in America’s 250th year.",
-    "url": "https://www.gov.uk/government/news/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk",
-    "urlToImage": "https://assets.publishing.service.gov.uk/media/6b293de6e5a4867a05ed2a2c/s960_UK_Gov_Logo.jpg",
-    "publishedAt": "2026-12-21T14:57:10Z",
-    "content": "The UK today announced the newest cohort of 56 Marshall Scholars, welcoming a new generation of exceptional American students who will pursue fully funded graduate study at universities across the UK… [+7436 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Abcnews.com"
-    },
-    "author": "RONALD BLUM",
-    "title": "US soccer coach Martinez wants 'arrogance and personality' of World Cup winner",
-    "description": "Roberto Martinez has been hired to coach the U.S. men's national soccer team",
-    "url": "https://abcnews.com/US/wireStory/new-us-soccer-coach-roberto-martinez-arrogance-personality-139091049",
-    "urlToImage": "https://i.abcnewsfe.com/a/92a4bb6a-3bad-40fd-b8db-e89832216a7a/wirestory_61dd9ec831afe83466b28c03d3216466_16x9.jpg?w=1600",
-    "publishedAt": "2026-12-21T14:25:04Z",
-    "content": "Roberto Martinez is looking beyond the 2030 World Cup to a future when the U.S. men's soccer team will be a world power.\r\nMartinez was hired Monday to coach the U.S., tasked with following Mauricio P… [+4974 chars]"
   }
 ]

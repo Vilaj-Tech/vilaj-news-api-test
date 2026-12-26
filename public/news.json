@@ -1,6 +1,32 @@
 [
   {
     "source": {
+      "id": "nbc-news",
+      "name": "NBC News"
+    },
+    "author": "Justin Rohrlich",
+    "title": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M; alleges she ignored warning signs",
+    "description": "The parents of a 7-year-old girl who survived an October school shooting have filed a $100 million lawsuit against the teenage suspect’s mother, alleging she was negligent when she bought her son the 12-gauge shotgun used to kill three students and a teacher.",
+    "url": "https://www.nbcnews.com/news/us-news/family-girl-wounded-oregon-school-shooting-sues-suspects-mother-rcna616341",
+    "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-10/261030-Silver-Rail-Elementary-School-aa-648-a86870.jpg",
+    "publishedAt": "2026-12-24T21:09:19Z",
+    "content": "The parents of a 7-year-old girl who survived an October school shooting have filed a $100 million lawsuit against the teenage suspect’s mother, alleging she was negligent when she bought her son the… [+5476 chars]"
+  },
+  {
+    "source": {
+      "id": "business-insider",
+      "name": "Business Insider"
+    },
+    "author": "Tristin Hoffman",
+    "title": "The 20 most popular travel destinations for Americans this holiday season",
+    "description": "Recent AAA booking data show warm-weather regions top the lists of destinations Americans are visiting this holiday season.",
+    "url": "https://www.businessinsider.com/top-travel-destinations-for-americans-this-holiday-season-2026-12",
+    "urlToImage": "https://i.insider.com/6b2d6a24616bd8d572a461fd?width=1200&format=jpeg",
+    "publishedAt": "2026-12-24T18:58:02Z",
+    "content": "Americans are enjoying places like Hawaii and Florida this holiday season.JEWEL SAMAD/AFP via Getty Images\r\n<ul><li>Americans are headed to warm weather destinations this holiday season, according to… [+14056 chars]"
+  },
+  {
+    "source": {
       "id": null,
       "name": "Geographyrealm.com"
     },
@@ -102,31 +128,5 @@
     "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/kids-social-media-phone-technology-gambling.jpg",
     "publishedAt": "2026-12-23T20:44:03Z",
     "content": "A Pennsylvania school district is taking aim at youth gambling addiction before students are even old enough to place their first legal bet.\r\nThis fall, the Scranton School District rolled out a new … [+3252 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Researchbuzz.me"
-    },
-    "author": "Tara Calishain",
-    "title": "Rihanna, Brazil Hydropower, Ohio Data Centers, More: ResearchBuzz AI Update, December 23, 2026",
-    "description": "AI PROBLEMS Orlando Weekly: ChatGPT told Orlando woman where to hide before shooting Rihanna’s home, court records say. \"The Orlando woman accused of a shooting at Rihanna’s home consulted ChatGPT for the singer’s address and safety tips before the attack, co…",
-    "url": "https://researchbuzz.me/2026/12/23/rihanna-brazil-hydropower-ohio-data-centers-more-researchbuzz-ai-update-december-23-2026/",
-    "urlToImage": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
-    "publishedAt": "2026-12-23T18:37:49Z",
-    "content": "AI PROBLEMS \r\nOrlando Weekly: ChatGPT told Orlando woman where to hide before shooting Rihannas home, court records say. “The Orlando woman accused of a shooting at Rihannas home consulted ChatGPT fo… [+6996 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "New York Post"
-    },
-    "author": "Zain Khan",
-    "title": "California kids could be banned from using cellphones all day at school under new bill",
-    "description": "Assembly Bill 229 would restrict students' smartphone use from the first bell to the last, but key details, including enforcement, are still undecided.",
-    "url": "https://nypost.com/2026/12/22/us-news/california-bill-could-take-school-cellphone-crackdown-even-further/",
-    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42785391.jpg?quality=75&strip=all&w=1200",
-    "publishedAt": "2026-12-22T20:17:16Z",
-    "content": "California kids could soon have to kiss their cellphones goodbye from the first bell to the last.\r\nA new bill in Sacramento would crack down on smartphone use throughout the school day, including lun… [+2867 chars]"
   }
 ]

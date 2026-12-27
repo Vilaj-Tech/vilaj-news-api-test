@@ -1,6 +1,71 @@
 [
   {
     "source": {
+      "id": "fox-news",
+      "name": "Fox News"
+    },
+    "author": "Julia Fields, Caitlyn Martyn",
+    "title": "Built from Scratch: How $1,500 Ford truck grew into nationwide fruit-tree business",
+    "description": "Florida couple Vicky and Mickey Popat grew PlantOGram from a passion for growing fruit trees into a nationwide business, shipping over 200 live tree varieties across the country.",
+    "url": "https://www.foxnews.com/lifestyle/built-from-scratch-1500-ford-truck-grew-nationwide-fruit-tree-business",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/untitled-design-2026-12-22t150700.313.png",
+    "publishedAt": "2026-12-26T16:28:45Z",
+    "content": "For Mickey and Vicky Popat, growing fruit trees started as a weekend hobby in their Florida backyard. They planted trees, watched them grow and savored the reward of harvesting fruit they tended them… [+6467 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Savannah Morning News"
+    },
+    "author": "Jane Imbody",
+    "title": "Women's flag football coming to Savannah State University",
+    "description": "Savannah State joins two other Georgia HBCUs in launching club women's flag football programs, expanding college athletic opportunities.",
+    "url": "https://www.savannahnow.com/story/news/local/2026/12/26/savannah-state-university-launches-club-womens-flag-football-club-program-georgia-hbcu-nfl/93348478007/",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+    "publishedAt": "2026-12-26T10:03:32Z",
+    "content": "Savannah State University is launching a club women's flag football club program as part of a partnership among Georgia's three public historically Black colleges and universities, with financial sup… [+3248 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Naturalnews.com"
+    },
+    "author": "Belle Carter",
+    "title": "Google Agrees to $1 Billion FTC Settlement Over Default Activation of Gemini AI on Children’s Accounts",
+    "description": "Google has agreed to pay $1 billion to settle Federal Trade Commission charges that it turned its Gemini AI chatbot on by default for children under 13 without adequately notifying parents or obtaining their consent. The FTC filed the complaint and stipulated…",
+    "url": "https://www.naturalnews.com/2026-12-26-google-agrees-ftc-settlement-default-activation-gemini-ai.html",
+    "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ftc-settlement-google-gemini-ai-coppa-violation-7767-1798214990131-93c97d6d-original.jpg",
+    "publishedAt": "2026-12-26T06:00:00Z",
+    "content": "Google has agreed to pay $1 billion to settle Federal Trade Commission charges that it turned its Gemini AI chatbot on by default for children under 13 without adequately notifying parents or obtaini… [+8686 chars]"
+  },
+  {
+    "source": {
+      "id": "rte",
+      "name": "RTE"
+    },
+    "author": "RTÉ Entertainment",
+    "title": "The stars we said goodbye to in 2026",
+    "description": "As 2026 draws to a close, we remember the actors, musicians, broadcasters, and creatives who died this year and left behind a mark on popular culture",
+    "url": "https://www.rte.ie/entertainment/2026/1226/1602276-the-stars-we-said-goodbye-to-in-2026/",
+    "urlToImage": "https://www.rte.ie/images/002589b6-1600.jpg",
+    "publishedAt": "2026-12-26T06:00:00Z",
+    "content": "As 2026 draws to a close, we remember the actors, musicians, broadcasters, and creatives who died this year and left behind a mark on popular culture\r\nFrom global stars to homegrown favourites, their… [+45615 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Wnd.com"
+    },
+    "author": "Josh Hammer",
+    "title": "Democrats’ war on the Supreme Court",
+    "description": "'Legislation would limit the justices' terms to 18 years of services or the age of 75, whichever comes first'",
+    "url": "https://www.wnd.com/2026/12/democrats-war-supreme-court/",
+    "urlToImage": "https://www.wnd.com/wp-content/uploads/2026/10/elissa-slotkin-angry-jpg-1200x630.jpg",
+    "publishedAt": "2026-12-25T22:38:50Z",
+    "content": "Democrats haven’t been coy about their hopes to make life hell for the Trump administration, come January.\r\nBut it’s not just the executive branch. Congressional Democrats are also gearing up for war… [+5043 chars]"
+  },
+  {
+    "source": {
       "id": "nbc-news",
       "name": "NBC News"
     },
@@ -63,70 +128,5 @@
     "urlToImage": "https://s.yimg.com/lo/mysterio/api/d7246f53ffb01cb2520787faf7e8bae1a389c23d1e2f060b3863deca4b075c6e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faustin_american_statesman_hearst_articles_361%2F235e10387be5b2d90550e08046adac42.jpg",
     "publishedAt": "2026-12-24T12:00:00Z",
     "content": "As an East Texas kid, it took me years to reconcile how a morbidly obese white man in a red suit could sneak into my mostly Black neighborhood in North Tyler every December, shimmy down the chimneys,… [+8385 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Coolcatteacher.com"
-    },
-    "author": "coolcatteacher@gmail.com (Victoria A Davis, Cool Cat Teacher), Victoria A Davis, Cool Cat Teacher",
-    "title": "AI in the Classroom: Will AI Replace Teachers?",
-    "description": "From the Cool Cat Teacher Blog by Vicki Davis Subscribe to the 10 Minute Teacher Podcast and Cool Cat Teacher Talk anywhere you listen to podcasts.\nWill AI replace teachers? Georgia Tech's David Joyner and the Christensen Institute's Thomas Arnett on AI tutor…",
-    "url": "https://www.coolcatteacher.com/stoppretending/",
-    "urlToImage": "https://www.coolcatteacher.com/wp-content/uploads/2026/12/ai-in-the-classroom-will-ai-replace-teachers-cool-cat-teacher-talk-s8e11.png",
-    "publishedAt": "2026-12-24T11:17:00Z",
-    "content": "Will AI replace teachers? This is a question that has come up constantly in this seven-part series, full of experts, classroom teachers, researchers, authors and administrators. They are pretty consi… [+81990 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Zerohedge.com"
-    },
-    "author": "Tyler Durden",
-    "title": "Doing Beijing's Work for It: The USAID Files Read Like A CCP Field Manual For Info Control",
-    "description": "Doing Beijing's Work for It: The USAID Files Read Like A CCP Field Manual For Info Control\n\n Authored by Stu Cvrk via The Epoch Times,\r\nThe Chinese Communist Party (CCP) has spent more than two decades and untold billions trying to convince the world that Ame…",
-    "url": "https://www.zerohedge.com/geopolitical/doing-beijings-work-it-usaid-files-read-ccp-field-manual-info-control",
-    "urlToImage": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/11467-1-id5821474-GettyImages-2197432945KO-1080x720.jpg",
-    "publishedAt": "2026-12-24T04:30:00Z",
-    "content": "Authored by Stu Cvrk via The Epoch Times,\r\nThe Chinese Communist Party (CCP) has spent more than two decades and untold billions trying to convince the world that America's institutions are corrupt, … [+8450 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Artsjournal.com"
-    },
-    "author": "The Galloway School",
-    "title": "The Galloway School seeks Director of Fine Arts",
-    "description": "The Galloway School seeks Director of Fine Arts. Salary is between $115,000-$125,000",
-    "url": "https://www.artsjournal.com/2026/12/the-galloway-school-seeks-director-of-fine-arts.html",
-    "urlToImage": null,
-    "publishedAt": "2026-12-24T02:59:05Z",
-    "content": "The Director of Fine Arts (Director) will lead the development and implementation of The Galloway Schools (Galloway) Fine Arts Program, across Galloways prekindergarten (pre-K) through 12th grade stu… [+18445 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "New York Post"
-    },
-    "author": "Josh Hammer",
-    "title": "Elissa Slotkin’s Supreme Court ploy betrays her craven aims",
-    "description": "It’s the most flagrantly unconstitutional piece of legislation any Congresscritter has devised in recent memory — and it reveals a great deal about the Democrats' priorities.",
-    "url": "https://nypost.com/2026/12/23/opinion/elissa-slotkins-supreme-court-ploy-betrays-her-craven-aims/",
-    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/ELDMEDL.jpg?quality=75&strip=all&w=1200",
-    "publishedAt": "2026-12-23T23:14:00Z",
-    "content": "Democrats havent been coy about their plans to make life hell for President Donald Trump come January.\r\nBut its not just the executive branch: Congressional Democrats are also gearing up for war on t… [+4903 chars]"
-  },
-  {
-    "source": {
-      "id": "fox-news",
-      "name": "Fox News"
-    },
-    "author": "Julia Bonavita",
-    "title": "Pennsylvania schools launch nation’s first class to fight surging teen gambling addiction",
-    "description": "The Scranton School District is teaching fifth and ninth graders how video games and apps mimic casino designs, aiming to curb youth gambling addiction.",
-    "url": "https://www.foxnews.com/media/pennsylvania-schools-launch-nations-first-class-fight-surging-teen-gambling-addiction",
-    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/kids-social-media-phone-technology-gambling.jpg",
-    "publishedAt": "2026-12-23T20:44:03Z",
-    "content": "A Pennsylvania school district is taking aim at youth gambling addiction before students are even old enough to place their first legal bet.\r\nThis fall, the Scranton School District rolled out a new … [+3252 chars]"
   }
 ]

@@ -1,6 +1,110 @@
 [
   {
     "source": {
+      "id": "cnn",
+      "name": "CNN"
+    },
+    "author": "CNN Editorial Research",
+    "title": "YEAR IT ALL WENT CRAZY!",
+    "description": "YEAR IT ALL WENT CRAZY!\r\n\n \n \n \n (Main headline, 2nd story, link)\r\n\n \r\n\n \r\n\n \n Related stories:GOODBYE, 2026",
+    "url": "https://www.cnn.com/us/2026-in-review",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1179736900.jpg?c=original",
+    "publishedAt": "2026-12-31T16:43:36Z",
+    "content": "Here is a look back at the events of 2026. Notable US Events January 3 - President Donald Trump announces that the US carried out a “large scale strike against Venezuela” and that President Nicolas M… [+30815 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Plos.org"
+    },
+    "author": "Hannah K. Smalley Pinar Keskinocak Maryann G. Delea Obiora A. Eneanya Ouakou Tchindebet Jessica van Loben Sels Adam Weiss",
+    "title": "Diagnostics to detect Dracunculus medinensis analytes in biospecimens in the last mile of disease eradication: The impacts of diagnostic accuracy, deployment protocol and tethering compliance",
+    "description": "Author summary Guinea worm infections in animals, especially dogs, challenge efforts to eradicate the disease. Tethering of dogs and treatment of water sources help to reduce dog infections, and diagnostics are under development to further support reductions …",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014957",
+    "urlToImage": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014957.g004&size=inline",
+    "publishedAt": "2026-12-31T14:00:00Z",
+    "content": "Citation: Smalley HK, Keskinocak P, Delea MG, Eneanya OA, Tchindebet O, van Loben Sels J, et al. (2026) Diagnostics to detect Dracunculus medinensis analytes in biospecimens in the last mile of disea… [+29941 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Ewtnnews.com"
+    },
+    "author": "Francesca Pollio Fenton",
+    "title": "Year in review: Top 10 Catholic stories of 2026",
+    "description": "2026 was filled with impactful moments. Here are some of the top Catholic stories of the year.",
+    "url": "https://www.ewtnnews.com/world/us/year-in-review-top-10-catholic-stories-of-2026",
+    "urlToImage": "https://cdn.ewtn.com/v1/ewtn-news/en/WhatsApp_Image_2026-11-13_at_11.35.07_cwvlmg?f=auto",
+    "publishedAt": "2026-12-31T13:00:00Z",
+    "content": "2026 was filled with impactful moments from the beatification of Archbishop Fulton Sheen to Pope Leo XIV writing his first encyclical, Magnifica Humanitas.\r\nHere are some of the top Catholic moments … [+10403 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "The Atlantic"
+    },
+    "author": "Rose Horowitch",
+    "title": "How the South Swallowed Higher Education",
+    "description": "The college business is rough these days—unless you’re a big-name southern state school.",
+    "url": "https://www.theatlantic.com/ideas/2026/12/southern-public-universities-enrollment/689937/?utm_source=feed",
+    "urlToImage": null,
+    "publishedAt": "2026-12-31T12:00:00Z",
+    "content": "The University of South Carolina enrolls about 33,200 undergraduates at its flagship campus. That’s almost six times as many as Princeton. In fact, it’s more people than live in Princeton, New Jersey… [+8676 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Common Dreams"
+    },
+    "author": "Sarah Van Gelder",
+    "title": "2026—The Year Everything Flipped",
+    "description": "Some years are predictable. Draw a straight line from last year, and you can pretty much tell how this one will end.Not 2026. Few predicted the extent of the Blue Tsunami, or that President Donald Trump would start a war with Iran that—instead of showcasing A…",
+    "url": "https://www.commondreams.org/opinion/2026-year-everything-flipped",
+    "urlToImage": "https://www.commondreams.org/media-library/james-talarico-supporters-celebrate-on-election-night-in-austin-texas.jpg?id=68591645&width=1200&height=600&coordinates=0%2C414%2C0%2C414",
+    "publishedAt": "2026-12-31T11:48:02Z",
+    "content": "Some years are predictable. Draw a straight line from last year, and you can pretty much tell how this one will end.Not 2026. Few predicted the extent of the Blue Tsunami, or that President Donald Tr… [+76630 chars]"
+  },
+  {
+    "source": {
+      "id": "al-jazeera-english",
+      "name": "Al Jazeera English"
+    },
+    "author": "Kristen Talman",
+    "title": "Inside the US exit from UNESCO and the $757m left unpaid",
+    "description": "Washington's departure comes just three years after rejoining the UN agency in part to counter China's influence.",
+    "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
+    "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b35b0201ba1f-1798680608.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-31T05:07:34Z",
+    "content": "The United States has withdrawn from the United Nations Educational, Scientific and Cultural Organization (UNESCO), leaving the agency it helped establish eight decades ago with an outstanding balanc… [+10170 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Dailymail.com"
+    },
+    "author": "Daniel Hannan",
+    "title": "DANIEL HANNAN: There's only one solution to stop this population timebomb",
+    "description": "Unless we have more babies, we are doomed. Our leaders should be talking of little else. Yet the subject is, bizarrely, ignored.",
+    "url": "https://www.dailymail.com/opinion/uk/article-16402837/DANIEL-HANNAN-solution-stop-population-timebomb.html",
+    "urlToImage": "https://i.dailymail.com/1s/2026/12/30/21/113352961-0-image-m-16_1798667013153.jpg",
+    "publishedAt": "2026-12-31T00:38:31Z",
+    "content": "Unless we have more babies, we are doomed. Our leaders should be talking of little else. Yet the subject is, bizarrely, ignored.\r\nMore than half a century has passed since our birth rate was last at … [+7638 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "New Zealand Herald"
+    },
+    "author": null,
+    "title": "Summer questions: Kernel’s Dean Anderson on being at the helm of a fast-growing investment fund manager as AI changes the way we work",
+    "description": "Dean Anderson says the country needs a vision, as he grows his funds management business.",
+    "url": "https://www.nzherald.co.nz/business/personal-finance/kiwisaver/summer-questions-kernels-dean-anderson-on-being-an-the-helm-of-a-fast-growing-investment-fund-manager-as-ai-changes-the-way-we-work/premium/M6LB6YSOSFENJDOYA4YCIMPWBQ/",
+    "urlToImage": "https://www.nzherald.co.nz/resizer/v2/DLUM7F7FSBBBDJMSO4FVYZXL6Q.png?auth=0d484193dd51c97e103f704249c02698dfcb943a321ba629bb73b76249ac65db",
+    "publishedAt": "2026-12-30T22:00:00Z",
+    "content": "What achievement this year gave you the greatest satisfaction? \r\nThe people, no question. Its been a real honour watching exceptional talent step up this year, and at the same time seeing great peopl… [+7156 chars]"
+  },
+  {
+    "source": {
       "id": null,
       "name": "Wnd.com"
     },
@@ -24,109 +128,5 @@
     "urlToImage": "https://s.yimg.com/lo/mysterio/api/b4135155331ca070399b6393ff3cb7d82551e3cbdb2aee6e030091cb62601e8f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_opinion_532%2Fe5a1ff950f70754879fa016c86079481.jpg",
     "publishedAt": "2026-12-30T11:04:50Z",
     "content": "On any fall Saturday, tens of thousands of people fill stadiums in towns much of the world could not find on a map. They come to watch 20-year-olds who, on Monday morning, will be back in chemistry l… [+8848 chars]"
-  },
-  {
-    "source": {
-      "id": "the-times-of-india",
-      "name": "The Times of India"
-    },
-    "author": "Sanjay Sharma",
-    "title": "Meet Sanjeev Tirath, the BITS Pilani alumnus who pledged $1 million with his wife Namita to support scholarships for women students, artificial intelligence research and academic infrastructure at his alma mater",
-    "description": "BITS Pilani alumnus Sanjeev Tirath and his wife Namita have pledged $1 million to support women's education, artificial intelligence research and academic infrastructure at the institute. The contribution will fund merit-based scholarships for financially dis…",
-    "url": "https://timesofindia.indiatimes.com/education/news/meet-sanjeev-tirath-the-bits-pilani-alumnus-who-pledged-1-million-with-his-wife-namita-to-support-scholarships-for-women-students-artificial-intelligence-research-and-academic-infrastructure-at-his-alma-mater/articleshow/137164422.cms",
-    "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137164985/137164985.jpg",
-    "publishedAt": "2026-12-30T10:55:20Z",
-    "content": "A university education can change the course of one person's life, but when that person decides to give back, the impact can extend to generations that follow. For BITS Pilani, a recent contribution … [+4181 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Abcnews.com"
-    },
-    "author": "Hannah Demissie",
-    "title": "Khanna to court Black voters in South Carolina as he mulls likely 2028 bid",
-    "description": "Rep. Ro Khanna’s upcoming visit to South Carolina signals his focus on the state in a likely presidential run and previews how he’ll work to win over Black voters there.",
-    "url": "https://abcnews.com/Politics/rep-ro-khanna-court-black-voters-south-carolina/story?id=139245806",
-    "urlToImage": "https://i.abcnewsfe.com/a/f65e4ca6-339c-4faf-ab2d-8c05c44113b4/ro-khanna-ap-jt-261229_1798581808241_hpMain_16x9.jpg?w=1600",
-    "publishedAt": "2026-12-30T10:09:10Z",
-    "content": "Rep. Ro Khanna, who is likely to run for president, plans to hold a prayer breakfast in South Carolina, the first nominating state in the Democratic primary, on Jan. 13, according to a source with di… [+4202 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Unwantedlife.me"
-    },
-    "author": null,
-    "title": "Why Early Mental Health Screening Is Vital for Better Care - Unwanted Life",
-    "description": "The recognition of the importance of mental health has come far, but not far enough, and early mental health screening could aid in that",
-    "url": "https://unwantedlife.me/why-early-mental-health-screening-is-vital-for-better-care",
-    "urlToImage": "https://unwantedlife.me/wp-content/uploads/2026/12/feature-Why-Early-Mental-Health-Screening-Is-Vital-for-Better-Care-Wellbeing-Unwanted-Life.jpg",
-    "publishedAt": "2026-12-30T09:59:15Z",
-    "content": "Many times throughout my life, my clear mental health issues were either missed or dismissed. One way to solve this would be to incorporate early mental health screening as a matter of course in our … [+16914 chars]"
-  },
-  {
-    "source": {
-      "id": "rte",
-      "name": "RTE"
-    },
-    "author": "RTÉ Entertainment",
-    "title": "The stars we said goodbye to in 2026",
-    "description": "As 2026 draws to a close, we remember the actors, musicians, broadcasters, and creatives who died this year and left behind a mark on popular culture",
-    "url": "https://www.rte.ie/entertainment/2026/1230/1602276-the-stars-we-said-goodbye-to-in-2026/",
-    "urlToImage": "https://www.rte.ie/images/002589b6-1600.jpg",
-    "publishedAt": "2026-12-30T06:00:00Z",
-    "content": "As 2026 draws to a close, we remember the actors, musicians, broadcasters, and creatives who died this year and left behind a mark on popular culture\r\nFrom global stars to homegrown favourites, their… [+51079 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Lifesciencesworld.com"
-    },
-    "author": "Ava Reynolds",
-    "title": "Are white tail deer in all 50 states?",
-    "description": "White-Tailed Deer: Are They Truly in All 50 States? No, white-tailed deer are not found in all 50 U.S. states, although their range is extensive; they are absent from Hawaii and limited in their presence in some Western states. The Ubiquitous White-Tailed Dee…",
-    "url": "https://www.lifesciencesworld.com/are-white-tail-deer-in-all-50-states/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-30T02:00:35Z",
-    "content": "White-Tailed Deer: Are They Truly in All 50 States?\r\nNo, white-tailed deer are not found in all 50 U.S. states, although their range is extensive; they are absent from Hawaii and limited in their pre… [+12297 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "On3.com"
-    },
-    "author": "Steve Wiltfong",
-    "title": "Four-star DL Isaac Kalubi Lukuni picks Notre Dame over Georgia, Texas A&M and Washington",
-    "description": "Notre Dame adds another blue-chipper to its Top100 recruiting class.",
-    "url": "https://on3.com/rivals/news/four-star-dl-isaac-kalubi-lukuni-picks-notre-dame-over-georgia-texas-am-and-washington/",
-    "urlToImage": "https://s.yimg.com/lo/mysterio/api/c81de1527f771630c7f8efbb4fc5ba57c8a7b16f724a14d99ab38b8317666f35/lightyear_networkapi/resizefill_w1200_h630%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fon3_recruiting_articles_521%2F6a511fa8374b8ae4ee58a5700aa554e6.jpg_up.jpg",
-    "publishedAt": "2026-12-30T00:04:11Z",
-    "content": "Rabun Gap Nacoochee School (Ga.) blue-chip 2028 defensive lineman Isaac Kalubi Lukuni announced his commitment to Notre Dame on Friday during a live broadcast on the Rivals YouTube Channel.\r\nThe four… [+1345 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "New York Post"
-    },
-    "author": "Will Zimmerman",
-    "title": "Shocking corporal punishments taking place in US schools: isolation, taped mouths and paddle spanking",
-    "description": "States have resorted to seemingly draconian methods of maintaining discipline in the classroom.",
-    "url": "https://nypost.com/2026/12/29/us-news/shocking-corporal-punishments-taking-place-in-us-schools-isolation-taped-mouths-and-paddle-spanking/",
-    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-a98i1twxb-1798582176744.jpg?quality=75&strip=all&1798564235&w=1200",
-    "publishedAt": "2026-12-29T22:10:53Z",
-    "content": "The case of a Texas 13-year-old who chose to be spanked with a paddle rather than be suspended highlights how corporal punishment is alive and well in US schools.\r\nFifteen states across the US still … [+7284 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Dailymail.com"
-    },
-    "author": "Eleanor Harding",
-    "title": "Labour's special needs reforms dealt blow as minister admits expert support is 'patchy'",
-    "description": "Georgia Gould said there is 'a lot of work to do' to get the 'experts at hand' service running - a key component of the reforms.",
-    "url": "https://www.dailymail.com/news/article-16399165/Labour-special-needs-reforms-minister-experts-patchy.html",
-    "urlToImage": "https://i.dailymail.com/1s/2026/12/29/16/113328505-0-image-m-19_1798562207568.jpg",
-    "publishedAt": "2026-12-29T16:39:30Z",
-    "content": "Labour's special needs overhaul has hit a stumbling block after the Schools Minister admitted access to the experts needed is 'patchy'.\r\nGeorgia Gould said there is 'a lot of work to do' to get the '… [+3017 chars]"
   }
 ]
